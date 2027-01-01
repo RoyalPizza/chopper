@@ -1,0 +1,9 @@
+// Windows resources: the icon and the manifest. build.bat runs rc.exe from the project root.
+
+#include <windows.h>
+
+// Explorer and the taskbar show it, and the window uses it. Drawn by tools/make_icon.py.
+1 ICON "assets\\chopper.ico"
+
+// No admin, Windows 10/11, per-monitor DPI.
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "src\\app.manifest"
